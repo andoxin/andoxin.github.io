@@ -312,6 +312,8 @@ figcaption { font: 500 13px/1.5 var(--f-label); color: var(--muted); margin-top:
   --a1: #5cff1f; --on-a1: #000; --a2: #b36aff; --a3: #00ffff; --at: #5cff1f;
   --f-title: "Bai Jamjuree", sans-serif; --title-weight: 700; --f-body: "Tomorrow", sans-serif; }
 .t-bitsy .steps .n, .t-bitsy .stat .v, .t-bitsy .next strong { font-family: "Doto", monospace; }
+/* Doto est très large : titre "Projet suivant" plus petit pour tenir sur une ligne */
+.t-bitsy .next strong { font-size: clamp(20px, 6vw, 100px); white-space: nowrap; overflow-wrap: normal; }
 .motif.pixels { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .5; }
 .motif.pixels rect { animation: pix 4s steps(2) infinite; }
 .motif.pixels .a1 { fill: #5cff1f; } .motif.pixels .a2 { fill: #b36aff; } .motif.pixels .a3 { fill: #00ffff; } .motif.pixels .fg { fill: #2a2a2a; }
